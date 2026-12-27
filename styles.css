@@ -1,0 +1,23 @@
+@font-face { font-family: "Space Grotesk"; font-weight: 400; src: url("fonts/SpaceGrotesk_400Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Space Grotesk"; font-weight: 600; src: url("fonts/SpaceGrotesk_600SemiBold.ttf") format("truetype"); font-display: swap; }
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #F6F3EC; color: #2E2D2B; font-family: "Space Grotesk", system-ui, sans-serif; font-size: 16px; line-height: 25px; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 24px 48px; }
+a { color: #3F5A2A; }
+.brand { font-weight: 600; letter-spacing: 0.2em; margin: 0 0 32px; }
+.brand a { color: #2E2D2B; text-decoration: none; }
+h1 { font-size: 28px; line-height: 36px; font-weight: 600; margin: 0 0 16px; }
+h2 { font-size: 20px; line-height: 28px; font-weight: 600; margin: 32px 0 8px; }
+p { margin: 0 0 8px; }
+.lead, .summary, .meta { color: #56534D; }
+.draft { background: #FFFFFF; border: 1px solid #E6E0D3; border-radius: 16px; padding: 8px 16px; margin-bottom: 24px; color: #56534D; }
+.tag { display: inline-block; vertical-align: middle; font-size: 12px; line-height: 16px; font-weight: 400; color: #56534D; border: 1px solid #E6E0D3; border-radius: 999px; padding: 2px 8px; margin-left: 4px; }
+.documents { list-style: none; padding: 0; margin: 24px 0 0; }
+.documents li { margin-bottom: 8px; }
+.documents a { display: block; background: #FFFFFF; border: 1px solid #E6E0D3; border-radius: 24px; padding: 16px; text-decoration: none; color: #2E2D2B; }
+.documents .title { display: block; font-weight: 600; }
+.documents .summary { display: block; font-size: 14px; line-height: 22px; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #E6E0D3; }
+footer h2 { margin-top: 0; }
+.meta { font-size: 14px; line-height: 22px; }
